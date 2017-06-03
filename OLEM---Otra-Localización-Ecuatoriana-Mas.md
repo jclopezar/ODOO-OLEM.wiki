@@ -16,7 +16,7 @@ Construiremos algo diferente, respetuoso de a la forma de manejar localizaciones
 
 Que sea migrable, con casos de usos y test que demuestren su funcionalidad. 
 
-Haremos hincapié en la documentación para usuarios finales y técnicas.
+Haremos hincapié en la documentación de técnica y de usuarios finale.
 
 Seguiremos los estándares fijados por la OCA.
 
